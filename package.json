@@ -28,7 +28,7 @@
     "@nuxt/image": "^2.2.1",
     "@nuxt/test-utils": "^4.4.0",
     "@nuxtjs/color-mode": "^4.1.0",
-    "@primevue/nuxt-module": "4.5.5",
+    "@primevue/nuxt-module": "5.0.4",
     "@unocss/nuxt": "^66.9.2",
     "@unocss/preset-icons": "^66.12.0",
     "@unocss/preset-web-fonts": "^66.12.0",
