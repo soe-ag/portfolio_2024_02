@@ -1,30 +1,50 @@
-# Portfolio 2024
+# Soe Aung · Portfolio
 
-Personal portfolio showcasing projects, work experience, and development skills.
+A responsive frontend developer portfolio built with Nuxt. It presents professional experience, projects, and case studies with light and dark themes.
 
 ## Stack
 
-- **[Nuxt 3](https://nuxt.com)** + **[Vue 3](https://vuejs.org/)** + **[TypeScript](https://www.typescriptlang.org/)**
-- **[UnoCSS](https://unocss.dev)** — atomic CSS with icon & web-font presets
-- **[PrimeVue 4](https://primevue.org)** — UI components (Aura theme)
-- **[@nuxt/image](https://image.nuxt.com)** — image optimization
-- **[@nuxtjs/color-mode](https://color-mode.nuxtjs.org/)** — dark / light mode
+- [Nuxt](https://nuxt.com/) 4, [Vue](https://vuejs.org/) 3, and TypeScript
+- [UnoCSS](https://unocss.dev/) for utility styles, icons, and web fonts
+- [PrimeVue](https://primevue.org/) 4 with the Aura theme
+- [Nuxt Image](https://image.nuxt.com/) and [Nuxt Color Mode](https://color-mode.nuxtjs.org/)
+- [Vitest](https://vitest.dev/) and Nuxt Test Utils for testing
 
-## Getting Started
+## Getting started
+
+Use Node.js 22 to match the CI workflow. Install dependencies and start the development server.
 
 ```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build
-npm run lint     # lint
+npm ci --legacy-peer-deps
+npm run dev
 ```
 
-## Structure
+Open [http://localhost:3000](http://localhost:3000).
 
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the production application |
+| `npm run preview` | Preview the production build |
+| `npm run generate` | Generate a static site |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Check TypeScript and Vue types |
+| `npm run test` | Run Vitest |
+
+GitHub Actions runs lint, type checking, and a production build on pushes and pull requests targeting `main`.
+
+## Project structure
+
+```text
+pages/              File-based routes, including /works and project detail pages
+components/         Project cards and case study components
+layouts/            Shared navigation and theme toggle
+utils/worksData.ts  Portfolio project data and case study content
+assets/css/         Global styles
+public/images/      Portfolio screenshots and other images
+tests/              Component, page, and data tests
 ```
-pages/       # Home, About, Works, Others
-components/  # Reusable UI components
-layouts/     # Shared page layouts
-utils/       # Data & constants
-assets/      # Global styles
-```
+
+To update a project, edit its entry in `utils/worksData.ts`. Project slugs are used for the `/works/[slug]` routes.
